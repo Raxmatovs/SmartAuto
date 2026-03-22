@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="SmartAuto.Admin/SmartAuto.Admin.csproj" />
+  <Project Path="SmartAuto.BLL/SmartAuto.BLL.csproj" />
+  <Project Path="SmartAuto.DAL/SmartAuto.DAL.csproj" />
+  <Project Path="SmartAuto.Models/SmartAuto.Models.csproj" />
+  <Project Path="SmartAuto.Web/SmartAuto.Web.csproj" />
+</Solution>
